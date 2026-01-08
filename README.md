@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=simone02472" alt="simone02472" /></a> </p>
 
-- 🌱 I’m currently learning **Astro-Mechanics**
+- 🌱 I’m currently learning **Aerospace-Engineering**
 
 - 📫 How to reach me **simone@folino.eu**
 
